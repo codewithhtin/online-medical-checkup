@@ -1,0 +1,195 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar-brand {
+  font-weight: 900;
+  font-size: 1rem;
+  color: #003366 !important;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #003366;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 500;
+  color: #003366;
+}
+
+.hero {
+  background: url("images/medical1.jpg") no-repeat center center/cover;
+  color: #003366;
+  padding: 120px 0;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.bg-primary {
+  background-color: #0d6efd;
+}
+
+.text-primary {
+  color: #0d6efd;
+}
+
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-primary {
+  background-color: #009688;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #00796b;
+}
+
+footer {
+  background-color: #212529;
+  font-size: 0.9rem;
+}
+
+form label {
+  font-weight: 600;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-3 {
+  margin-top: 1rem;
+}
+
+.py-5 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+button[type="submit"] {
+  padding: 10px 30px;
+  font-size: 1.1rem;
+}
+
+.border-success {
+  border-color: #198754;
+}
+
+.border-warning {
+  border-color: #ffc107;
+}
+
+.border-danger {
+  border-color: #dc3545;
+}
+
+#footer .animated-text {
+  position: relative;
+  display: inline-block;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+  animation: textAnimation 2s infinite;
+}
+
+@keyframes textAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+#footer .social-icons {
+  display: flex;
+  justify-content: space-around;
+}
+
+#footer .social-icons a {
+  color: white;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+#footer .social-icons a:hover {
+  transform: scale(1.2);
+  color: #00bcd4;
+}
+
+.footer-bottom {
+  color: white;
+  position: relative;
+  border-radius: 16px;
+  z-index: 1;
+}
+
+.footer-bottom:before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 2px;
+  background: white;
+  box-shadow: 0 0 10px rgba(255, 130, 37, 0.5);
+  z-index: -1;
+}
+
+@keyframes footerBgAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.services h2 {
+  color: #003366;
+}
+.services p {
+  color: #003366;
+}
+.page header h2 {
+  color: #003366;
+}
